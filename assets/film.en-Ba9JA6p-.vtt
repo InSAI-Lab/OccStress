@@ -97,5 +97,13 @@ In all, 184 protocols.
 You can compare model scores on the public leaderboard.
 
 25
-00:01:21.375 --> 00:01:24.275
+00:01:21.539 --> 00:01:23.969
+Measure your 3D model's downstream cost.
+
+26
+00:01:24.072 --> 00:01:26.832
+Test your 4D model against upstream stress.
+
+27
+00:01:27.375 --> 00:01:30.275
 One bad frame can derail a forecast.

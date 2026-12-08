@@ -1,4 +1,4 @@
-import{a as e,n as t,t as n}from"./jsx-runtime-B-hcVAMW.js";import{i as r,n as i}from"./index-BXXo0nQa.js";import{r as a}from"./PropagationCover-BYCn3Tro.js";var o=r(`check`,[[`path`,{d:`M20 6 9 17l-5-5`,key:`1gmf2c`}]]),s=r(`copy`,[[`rect`,{width:`14`,height:`14`,x:`8`,y:`8`,rx:`2`,ry:`2`,key:`17jyea`}],[`path`,{d:`M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2`,key:`zix9uf`}]]),c=`@inproceedings{zheng2026occstress,
+import{a as e,n as t,t as n}from"./jsx-runtime-B-hcVAMW.js";import{i as r,n as i}from"./index-B-U_FhwQ.js";import{r as a}from"./PropagationCover-DqW4lnOS.js";var o=r(`check`,[[`path`,{d:`M20 6 9 17l-5-5`,key:`1gmf2c`}]]),s=r(`copy`,[[`rect`,{width:`14`,height:`14`,x:`8`,y:`8`,rx:`2`,ry:`2`,key:`17jyea`}],[`path`,{d:`M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2`,key:`zix9uf`}]]),c=`@inproceedings{zheng2026occstress,
   title     = {{${i.name}: ${i.title}}},
   author    = {${i.authors.map(e=>e.name).join(` and `)}},
   booktitle = {Advances in Neural Information Processing Systems},
