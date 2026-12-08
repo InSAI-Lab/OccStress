@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="810" viewBox="300 140 810 810" role="img" aria-labelledby="title desc">
+<title id="title">OccStress</title>
+<desc id="desc">Mint occupancy cube and coral temporal slices with an extracted voxel.</desc>
+<defs><mask id="body-seams" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><rect width="1254" height="1254" fill="#fff" />
+      <polyline id="body-seam-0" points="340.781,429.000 585.000,570.000" fill="none" stroke="#000" stroke-width="5.5" stroke-linecap="butt" />
+      <polyline id="body-seam-1" points="707.110,499.500 585.000,570.000" fill="none" stroke="#000" stroke-width="5.5" stroke-linecap="butt" />
+      <polyline id="body-seam-2" points="585.000,852.000 585.000,570.000" fill="none" stroke="#000" stroke-width="5.5" stroke-linecap="butt" />
+<polyline id="cut-rim-seam" points="707.110,358.500 585.000,429.000 707.110,499.500 707.110,640.500 829.219,570.000" fill="none" stroke="#000" stroke-width="2.6" stroke-linejoin="miter" stroke-linecap="butt" /></mask><mask id="voxel-seams" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><rect width="1254" height="1254" fill="#fff" />
+      <polyline id="voxel-seam-0" points="827.487,289.000 949.597,359.500" fill="none" stroke="#000" stroke-width="5.0" stroke-linecap="butt" />
+      <polyline id="voxel-seam-1" points="1071.706,289.000 949.597,359.500" fill="none" stroke="#000" stroke-width="5.0" stroke-linecap="butt" />
+      <polyline id="voxel-seam-2" points="949.597,500.500 949.597,359.500" fill="none" stroke="#000" stroke-width="5.0" stroke-linecap="butt" />
+</mask><mask id="cue-occlusion" maskUnits="userSpaceOnUse" x="0" y="0" width="1254" height="1254"><rect width="1254" height="1254" fill="#fff" />
+    <polygon id="body-occluder-0" fill="#000" points="707.110,499.500 585.000,570.000 585.000,429.000 707.110,358.500" />
+    <polygon id="body-occluder-1" fill="#000" points="585.000,288.000 707.110,358.500 585.000,429.000 707.110,499.500 585.000,570.000 340.781,429.000" />
+    <polygon id="body-occluder-2" fill="#000" points="340.781,711.000 340.781,429.000 585.000,570.000 585.000,852.000" />
+    <polygon id="body-occluder-3" fill="#000" points="829.219,711.000 585.000,852.000 585.000,570.000 707.110,499.500 707.110,640.500 829.219,570.000" />
+    <polygon id="body-occluder-4" fill="#000" points="707.110,499.500 829.219,570.000 707.110,640.500 585.000,570.000" />
+    <polygon id="voxel-occluder-0" fill="#000" points="1071.706,430.000 949.597,500.500 949.597,359.500 1071.706,289.000" />
+    <polygon id="voxel-occluder-1" fill="#000" points="827.487,289.000 949.597,359.500 949.597,500.500 827.487,430.000" />
+    <polygon id="voxel-occluder-2" fill="#000" points="949.597,218.500 1071.706,289.000 949.597,359.500 827.487,289.000" />
+</mask></defs>
+<g id="extracted-voxel" mask="url(#voxel-seams)">
+    <polygon id="voxel-right" fill="#E28D7C" points="1071.706,430.000 949.597,500.500 949.597,359.500 1071.706,289.000" />
+    <polygon id="voxel-left" fill="#FFAA96" points="827.487,289.000 949.597,359.500 949.597,500.500 827.487,430.000" />
+    <polygon id="voxel-top" fill="#FFC2B1" points="949.597,218.500 1071.706,289.000 949.597,359.500 827.487,289.000" />
+</g>
+<g id="temporal-cue">
+<g id="slice-late">
+    <polygon id="slice-late-face-0" fill="#EAADA1" points="863.944,510.020 860.891,511.783 860.891,410.714 863.944,408.952" />
+    <polygon id="slice-late-face-1" fill="#FFC2B3" points="773.363,360.180 860.891,410.714 860.891,511.783 773.363,461.248" />
+    <polygon id="slice-late-face-2" fill="#FFD3C7" points="776.416,358.417 863.944,408.952 860.891,410.714 773.363,360.180" />
+</g>
+<g id="slice-early">
+    <polygon id="slice-early-face-0" fill="#F2CCC4" points="805.908,532.699 802.855,534.461 802.855,444.221 805.908,442.459" />
+    <polygon id="slice-early-face-1" fill="#FFD9D0" points="724.705,399.101 802.855,444.221 802.855,534.461 724.705,489.341" />
+    <polygon id="slice-early-face-2" fill="#FFE4DC" points="727.758,397.339 805.908,442.459 802.855,444.221 724.705,399.101" />
+</g>
+</g>
+<g id="body" mask="url(#body-seams)">
+    <polygon id="cut-wall" fill="#D5EDDF" points="707.110,499.500 585.000,570.000 585.000,429.000 707.110,358.500" />
+    <polygon id="cut-floor" fill="#EAF6EE" points="707.110,499.500 829.219,570.000 707.110,640.500 585.000,570.000" />
+    <polygon id="body-right" fill="#6BAD8D" points="829.219,711.000 585.000,852.000 585.000,570.000 707.110,499.500 707.110,640.500 829.219,570.000" />
+    <polygon id="body-left" fill="#89C8A8" points="340.781,711.000 340.781,429.000 585.000,570.000 585.000,852.000" />
+    <polygon id="body-top" fill="#AFE1C7" points="585.000,288.000 707.110,358.500 585.000,429.000 707.110,499.500 585.000,570.000 340.781,429.000" />
+</g>
+</svg>

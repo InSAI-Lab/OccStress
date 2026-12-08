@@ -1,0 +1,101 @@
+WEBVTT
+
+1
+00:00:03.255 --> 00:00:05.351
+How long can one bad frame last?
+
+2
+00:00:06.195 --> 00:00:09.235
+Watch the red car as one frame brightens.
+
+3
+00:00:10.205 --> 00:00:14.133
+Those views become a three-dimensional map of the street.
+
+4
+00:00:14.443 --> 00:00:17.561
+Recent maps sit beside the one from right now.
+
+5
+00:00:18.688 --> 00:00:22.565
+A forecaster reads that history and predicts the next map.
+
+6
+00:00:22.933 --> 00:00:26.855
+Each new prediction helps the model build the one after it.
+
+7
+00:00:29.620 --> 00:00:31.111
+The next frame is clean.
+
+8
+00:00:31.210 --> 00:00:33.243
+The bright one is half a second old.
+
+9
+00:00:33.863 --> 00:00:36.353
+One second ahead, where's the red car?
+
+10
+00:00:36.523 --> 00:00:38.693
+The clean forecast finds the car.
+
+11
+00:00:38.798 --> 00:00:40.933
+The other predicts empty space there.
+
+12
+00:00:41.168 --> 00:00:43.160
+Or change the map directly.
+
+13
+00:00:43.260 --> 00:00:47.038
+Same bus, same shape, but now it reads as a truck.
+
+14
+00:00:47.298 --> 00:00:50.698
+Half a second later, the forecast still sees a truck.
+
+15
+00:00:50.960 --> 00:00:52.850
+How long does the error linger?
+
+16
+00:00:53.060 --> 00:00:54.733
+It depends on the model.
+
+17
+00:00:54.893 --> 00:00:56.575
+Put the error half a second back.
+
+18
+00:00:56.678 --> 00:00:59.765
+OccWorld loses about 13% of its score.
+
+19
+00:00:59.880 --> 00:01:02.473
+GenieDrive loses less than 2%.
+
+20
+00:01:02.753 --> 00:01:05.250
+Across all five models we tested,
+
+21
+00:01:05.443 --> 00:01:09.243
+average loss was greatest when the current frame was wrong.
+
+22
+00:01:09.595 --> 00:01:13.348
+8 camera stressors, 8 for lidar, 5 for occupancy.
+
+23
+00:01:13.445 --> 00:01:16.158
+In all, 184 protocols.
+
+24
+00:01:16.658 --> 00:01:20.423
+You can compare model scores on the public leaderboard.
+
+25
+00:01:21.375 --> 00:01:24.275
+One bad frame can derail a forecast.

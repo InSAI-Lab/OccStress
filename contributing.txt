@@ -1,0 +1,20 @@
+# Contributing Results
+
+OccStress leaderboard entries are versioned result packages. A score is ranked only when every applicable protocol in its declared track is complete.
+
+## Submission Package
+
+1. Copy `public/submission-template.json` and fill every required field.
+2. Pin the benchmark version, code commit, checkpoint SHA256, dataset, track, and training setting.
+3. Include aggregate metrics and per-scene confusion matrices in the linked artifact archive.
+4. Run `npm run validate:data`, `npm test`, and `npm run build`.
+5. Open a pull request describing the model, checkpoint source, and any deviations from the standard adapter.
+
+Waymo-SC submissions must state whether the checkpoint is zero-shot or trained on Waymo. Manual, camera-upstream, point-upstream, and position-sweep results remain separate.
+
+## Verification Labels
+
+- **Verified:** complete artifacts were checked and metrics reproduced from the package.
+- **Reproduced:** OccStress authors ran an official or documented third-party release.
+- **Reported:** values come from the paper or an archived result summary.
+- **TBD:** visible coverage placeholder with no ranking metrics.
